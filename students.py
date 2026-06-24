@@ -7,3 +7,10 @@ students = [
         "course": "Frontend"
     }
 ]
+{
+        "firstName": "Max",
+        "lastName": "Hitch",
+        "age": 34,
+        "group": "group 83",
+        "course": "UI/UX"
+    },
